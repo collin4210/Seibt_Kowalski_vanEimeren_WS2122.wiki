@@ -1,0 +1,1 @@
+Erste Iteration des Domänenmodells zum WG-Einkaufsliste Problem
