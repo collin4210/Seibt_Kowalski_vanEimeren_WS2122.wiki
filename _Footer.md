@@ -1,1 +1,0 @@
-![Domänenmodell V1](file:///D:/THK%C3%B6ln/3.%20Semester/GDW/Dom%C3%A4nenmodell%20V1.png)
