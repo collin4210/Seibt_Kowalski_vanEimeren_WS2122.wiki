@@ -5,6 +5,7 @@ Mögliche Services:
  > ALDI
  > etc  
 * Google Maps API
+* Spoonacular API
 Datenschutz:
 * Keine Probleme, was den Datenschutz angeht, da die APIS jeweils nur zum Abfragen der Produkte und entsprechenden Preise dienen.
 * Bei der Google Maps API sollten keine Probleme entstehen
