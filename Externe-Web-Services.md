@@ -8,7 +8,7 @@
 
 * Google Maps API
 
-* Spoonacular API:
+* [Spoonacular API](https://spoonacular.com/food-api):
   * API mit Informationen zu Zutaten/ Produkten -> Grundlegende Logik funktioniert, einbindung in eigene API hat nicht funktioniert.
 
 * Datenschutz:
