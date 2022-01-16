@@ -9,3 +9,7 @@
 # Dritte Iteration des Domänenmodells
 
 ![Domänenmodell V3](https://user-images.githubusercontent.com/92260776/145196596-4dcfb34e-e345-444c-ac6f-4cde5b350375.png)
+
+# Vierte Iteration des Domänenmodell (FINAL)
+
+![Domänenmodell V4](https://user-images.githubusercontent.com/92260776/149674397-56b6f080-4110-463e-aa88-3d09b031152e.png)
