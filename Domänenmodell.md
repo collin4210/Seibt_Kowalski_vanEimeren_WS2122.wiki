@@ -1,3 +1,9 @@
+###  Final Changes:
+Da wir eine Einbindung eines externen Web-Services nicht realisieren konnten,\
+enthält das finale Domänenmodell nichtmehr die Stakeholder Supermarkt und Wochenmarkt bzw. Einkaufsmöglichkeit.\
+Außerdem fallen einige Informationen über die Produkte weg, wie die Verfügbarkeit und ob das Produkt aktuell im Angebot ist.
+
+
 # Erste Iteration des Domänenmodells zum WG-Einkaufsliste Problem
 
 ![Domänenmodell V1](https://user-images.githubusercontent.com/92260776/145196562-8048c37b-7a5f-45b6-8238-539743fb72a9.png)
