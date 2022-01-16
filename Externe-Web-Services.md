@@ -16,6 +16,8 @@
   * Bei der Google Maps API sollten keine Probleme entstehen
     * Kostet eventuell Geld? bzw. ab 200€ monatlichen Kosten\
 
+***
+
 ###  Proof of Concept:
 * Wahrscheinlichstes Anwendungsszenario:
   * Jeder Supermarkt, welche eine Entsprechende API zur freien Nutzung anbietet wird nach Möglichkeit implementiert
