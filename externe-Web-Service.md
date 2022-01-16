@@ -1,11 +1,13 @@
 Mögliche Services: 
 * Supermarkt APIs
- > Rewe
- > Lidl
- > ALDI
+ > Rewe,
+ > Lidl,
+ > ALDI,
  > etc  
 * Google Maps API
 * Spoonacular API
+ > API mit Informationen zu Zutaten/ Produkten
+
 Datenschutz:
 * Keine Probleme, was den Datenschutz angeht, da die APIS jeweils nur zum Abfragen der Produkte und entsprechenden Preise dienen.
 * Bei der Google Maps API sollten keine Probleme entstehen
