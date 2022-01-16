@@ -11,7 +11,7 @@ Außerdem fallen einige Informationen über die Produkte weg, wie die Verfügbar
 <details>
   <summary>Click to expand!</summary>
 
-![Domänenmodell V4](https://user-images.githubusercontent.com/92260776/149674397-56b6f080-4110-463e-aa88-3d09b031152e.png)
+![Domänenmodell V4](https://user-images.githubusercontent.com/92260776/149675780-2db0a54d-a7f7-4ffb-9504-e0242143a1e1.png)
 
  </details>
 
