@@ -6,7 +6,7 @@ Mögliche Services:
  > etc  
 * Google Maps API
 * Spoonacular API
- > API mit Informationen zu Zutaten/ Produkten
+ > API mit Informationen zu Zutaten/ Produkten -> Grundlegende Logik funktioniert, einbindung in eigene API hat nicht funktioniert.
 
 Datenschutz:
 * Keine Probleme, was den Datenschutz angeht, da die APIS jeweils nur zum Abfragen der Produkte und entsprechenden Preise dienen.
