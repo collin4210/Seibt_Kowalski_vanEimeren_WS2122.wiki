@@ -13,6 +13,9 @@
   <td>Konzeption REST</td>
 
   <td>Einbinden externer Web Service</td>
+  
+  <td>Programmierung</td>
+
 
 </tr>
 <tr> 
@@ -22,6 +25,7 @@
   <td>70%</td>
   <td>20%</td>
   <td>70%</td>
+<td>70%</td>
 
 </tr>
 <tr> 
@@ -31,7 +35,7 @@
   <td>15%</td>
   <td>40%</td>
   <td>15%</td>
-
+<td>15%</td>
 </tr>
 <tr> 
   <td>Konstantin Kowalski</td>
@@ -40,6 +44,7 @@
   <td>15%</td>
   <td>40%</td>
   <td>15%</td>
+<td>15%</td>
 </tr>
 
 
