@@ -15,6 +15,8 @@
   <td>Einbinden externer Web Service</td>
   
   <td>Programmierung</td>
+  <td>Wiki</td>
+
 
 
 </tr>
@@ -26,6 +28,7 @@
   <td>20%</td>
   <td>70%</td>
   <td>70%</td>
+  <td>10%</td>
 
 </tr>
 <tr> 
@@ -36,6 +39,7 @@
   <td>40%</td>
   <td>15%</td>
   <td>15%</td>
+  <td>45%</td>
 </tr>
 <tr> 
   <td>Konstantin Kowalski</td>
@@ -45,6 +49,7 @@
   <td>40%</td>
   <td>15%</td>
   <td>15%</td>
+<td>45%</td>
 </tr>
 
 
